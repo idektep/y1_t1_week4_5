@@ -10,7 +10,7 @@ void setup() {
 }
 
 void loop() {
-  int buttonState = digitalRead(BUTTON_PIN);
+  int buttonState = digitalRead(BUTTON_PIN); // อ่านค่าปุ่ม กด=LOW ปล่อย= HIGH
 
   if (buttonState == LOW) {
     // กดปุ่ม = LED กระพริบ
