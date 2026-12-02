@@ -1,0 +1,28 @@
+
+#define LED_PIN 14
+#define BUTTON_PIN 27
+
+void setup() {
+
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(BUTTON_PIN, INPUT_PULLUP);
+  digitalWrite(LED_PIN, LOW);
+}
+
+void loop() {
+  int buttonState = digitalRead(BUTTON_PIN);
+
+  if (buttonState == LOW) {
+    // กดปุ่ม = LED กระพริบ
+    digitalWrite(LED_PIN, HIGH);
+    delay(500);
+
+    digitalWrite(LED_PIN, LOW);
+    delay(500);
+  }
+  else {
+    // ปล่อยปุ่ม = LED ดับ
+    digitalWrite(LED_PIN, LOW);
+    delay(200);
+  }
+}
